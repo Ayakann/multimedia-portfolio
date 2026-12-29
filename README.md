@@ -30,9 +30,10 @@ Both cartoons were edited in Adobe Premiere Pro.
 
 Two promos animated in Adobe After Effects: a product ad with a colour theme for each device, and a vertical restaurant offer sized for stories.
 
-| Product promo | Pasta offer |
-| --- | --- |
-| <img src="motion-graphics/product-promo.gif" alt="Animated laptop and watch promo" width="560"> | <img src="motion-graphics/pasta-promo.gif" alt="Animated vertical pasta offer" width="200"> |
+<p align="center">
+  <img src="motion-graphics/product-promo.gif" alt="Animated laptop and watch promo" width="70%">
+  <img src="motion-graphics/pasta-promo.gif" alt="Animated vertical pasta offer" width="22%">
+</p>
 
 ## Perfume bottle
 
