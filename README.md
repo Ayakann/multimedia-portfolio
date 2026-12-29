@@ -1,6 +1,8 @@
 # Multimedia portfolio
 
-Short animation and video projects. I wrote the stories, wrote the prompts to generate the characters with AI tools, and edited the videos.
+Cartoons, motion graphics and 3D product renders.
+
+For the two cartoons, I wrote the stories, wrote the prompts to generate the characters with AI tools, and edited the videos.
 
 ## Karko and Nona
 
@@ -22,4 +24,28 @@ A 96-second cartoon comedy about a chef whose ingredients come to life and wreck
 
 ![Brand identity sheet](the-impossible-kitchen/brand-identity.jpg)
 
-Edited in Adobe Premiere Pro.
+Both cartoons were edited in Adobe Premiere Pro.
+
+## Motion graphics
+
+Two promos animated in Adobe After Effects: a product ad with a colour theme for each device, and a vertical restaurant offer sized for stories.
+
+| Product promo | Pasta offer |
+| --- | --- |
+| <img src="motion-graphics/product-promo.gif" alt="Animated laptop and watch promo" width="560"> | <img src="motion-graphics/pasta-promo.gif" alt="Animated vertical pasta offer" width="200"> |
+
+## Perfume bottle
+
+A glass perfume bottle in Blender, rendered under three lighting setups.
+
+![Perfume bottle in studio light](3d-renders/perfume-studio.jpg)
+
+| Spotlight | Daylight |
+| --- | --- |
+| ![Perfume bottle under a spotlight](3d-renders/perfume-spotlight.jpg) | ![Perfume bottle in daylight](3d-renders/perfume-daylight.jpg) |
+
+---
+
+The promos and the bottle are practice concepts, not commissioned work. Product names and logos belong to their owners.
+
+© Abdelrahman Yakan. Please ask before reusing the images or videos.
